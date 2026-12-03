@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "better-compact",
+  "version": "4.1.1",
+  "description": "Compaction steering for Claude Code.",
+  "homepage": "https://github.com/koenvdheide/better-compact",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "hooks": []
+    }
+  }
+}
